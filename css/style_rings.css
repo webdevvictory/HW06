@@ -1,9 +1,11 @@
 body {
     margin: 0;
 }
+
 header {
     text-align: center;
 }
+
 .rings-container {
     position: relative;
     width: 380px;
@@ -20,22 +22,38 @@ header {
     position: absolute;
 }
 
-.blue   { border-color: #0085C7; }
-.black  { border-color: #000000; }
-.red    { border-color: #DF0024; }
-.yellow { border-color: #F4C300; }
-.green  { border-color: #009F3D; }
+.blue {
+    border-color: #0085C7;
+}
+
+.black {
+    border-color: #000000;
+}
+
+.red {
+    border-color: #DF0024;
+}
+
+.yellow {
+    border-color: #F4C300;
+}
+
+.green {
+    border-color: #009F3D;
+}
 
 .blue {
     top: 0;
     left: 0;
     z-index: 1;
 }
+
 .black {
     top: 0;
     left: 130px;
     z-index: 3;
 }
+
 .red {
     top: 0;
     left: 260px;
@@ -47,6 +65,7 @@ header {
     left: 65px;
     z-index: 2;
 }
+
 .green {
     top: 50px;
     left: 195px;
